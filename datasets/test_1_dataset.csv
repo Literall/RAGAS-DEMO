@@ -1,0 +1,11 @@
+input,ground_truth,retrieved_contexts
+What is Retrieval-Augmented Generation (RAG)?,RAG is a technique that enhances LLMs by combining retrieval from external knowledge sources with generation,"['RAG combines external document retrieval with LLM response generation to improve factual accuracy.']"
+How do embeddings help in semantic search?,Embeddings represent text as vectors, allowing semantic similarity search,"['Embeddings convert text into numeric vectors that capture meaning for similarity matching.']"
+What is the difference between GPT-3.5 and GPT-4?,GPT-4 is more advanced, better reasoning, larger context window,"['GPT-4 supports larger context, better reasoning, and more accurate language understanding.']"
+How does chunking improve RAG performance?,Chunking splits long texts into small passages that improve retrieval accuracy,"['Chunking helps retrieval by breaking long texts into smaller, semantically meaningful units.']"
+Explain few-shot learning,Few-shot learning allows LLMs to perform tasks with only a few example prompts,"['Few-shot learning uses examples in prompts to guide model behavior without fine-tuning.']"
+What is the purpose of prompt engineering?,Prompt engineering improves model output quality by structuring instructions,"['Prompt engineering designs better instructions to guide model behavior.']"
+How does temperature affect LLM output?,Temperature controls randomness in output, higher means more creative and varied,"['Temperature increases variability; low values make responses more deterministic.']"
+What is semantic similarity?,Semantic similarity measures how close two pieces of text are in meaning,"['Semantic similarity evaluates meaning, not word matching, using embeddings.']"
+Explain vector databases in AI applications,Vector databases store and search embeddings efficiently,"['Vector databases enable similarity search over embeddings for retrieval tasks.']"
+What are hallucinations in Large Language Models?,Hallucinations are confident but incorrect or fabricated responses,"['LLMs sometimes generate incorrect information, known as hallucinations.']"
